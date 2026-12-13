@@ -1,0 +1,7 @@
+.DS_Store
+*.local
+*.secret
+*.key
+*.pem
+.env*
+zsh/.zsh_history
